@@ -86,7 +86,6 @@ You can also get more information about the pricing page [here](https://www.data
 
 
 ### Grafana Cloud Pricing
-Grafana Cloud offers free, Pro, and Advanced plans. 
 
 **Pro Plan:**
 - Estimated Cost: $39/month
