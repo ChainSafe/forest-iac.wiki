@@ -53,20 +53,29 @@ In this section, we will calculate the cost estimations for various services und
 - Forest snapshot Node 
 - Forest sync Check Node
 - Snapshot spaces bucket
-
-We anticipate that the cumulative log output of all nodes will be about 100GB/month, and the estimated data from monitoring the infrastructure of all nodes will be about 20GB/month
+Total of 6 nodes for all services required to be monitored. We anticipate that the cumulative log output of all nodes will be about 100GB/month, and the estimated data from monitoring the infrastructure of all nodes will be about 20GB/month
 
 
 ### New Relic
 **New Relic Standard Plan(On demand)**
-- Estimated Cost: $105.1/month  
+- Estimated Cost: $56.1/month  
 
 The components include:
 - 1 free full platform user ($99/month/user for up to 5 additional users if needed).
-- 120GB of estimated data ingestion/month.100GB free and then  $0.30 per GB after that. 
+- 120GB of estimated data ingestion/month. 100GB free and then  $0.30 per GB after that. 
 - Basic users: unlimited
-- 2 Core user: $49/month per user
+- 1 Core user: $49/month per user
 - Data Retention: 8 days by default for free with an additional cost of $0.05/month for extended retention. 
+
+
+Integrations and Feature:
+- New Relic [Prometheus OpenMetrics](https://docs.newrelic.com/docs/infrastructure/prometheus-integrations/get-started/send-prometheus-metric-data-new-relic/#OpenMetrics) integrations of New Relic for Docker allow us to scrape Prometheus endpoints and send the data to New Relic, so we can store and visualize crucial metrics.
+- [Custom instrumentation](https://docs.newrelic.com/docs/apm/agents/manage-apm-agents/agent-data/custom-instrumentation/) and [Telemetry](https://github.com/newrelic/newrelic-telemetry-sdk-rust#readme), this could be used to monitor how fast a e.g., tipset validation executes, with historical data. This would let us spot performance regressions easily.
+- Easy to set up relic agent on Droplets to monitor, disk space, CPU, memory, running status, and logs)
+- Custom Alerts Setup: Datadog allows the creation of custom alerts based on metrics, traces, and logs.  New Relic allows for the creation of custom alerts using their Alerts UI or through the REST API.
+- Dashboard: New Relic provides interactive dashboards that can be customized to visualize metrics data. These dashboards support real-time tracking of metrics. 
+No native integration for Grafana Loki
+
 
 You can also get more details on the pricing page [here](https://newrelic.com/pricing#pricing_plan-data)
 
@@ -76,11 +85,19 @@ You can also get more details on the pricing page [here](https://newrelic.com/pr
 - Estimated Cost: $118/month
 
 The components include:
-- Infrastructure Monitoring: $18 per host/month. 
-- Log Management: $0.10 per ingested GB/month. 
-- Log Retention: $2.50 per million log events/month. 
-- Log Forwarding to Custom Destinations: $0.25 per GB outbound/destination/month.
+- Infrastructure Monitoring: $18 per host/month, for 6 nodes
+- Log Management: $0.10 per ingested GB/month. 120GB
+- Log Retention: $2.50 per million log events/month. 30 days 
+- Log Forwarding to Custom Destinations: $0.25 per GB outbound/destination/month. (If needed)
 - User Pricing: Not explicitly mentioned on their pricing page, and from further research, it appears they do not have per-user pricing.
+
+
+Integration and Features: 
+- DataDog [Prometheus OpenMetrics](https://docs.datadoghq.com/containers/docker/prometheus/?tab=standard) Collect our exposed Prometheus and OpenMetrics metrics from our Docker containers by using the Datadog Agent, Datadog supports Prometheus metrics, which allows you to send your - Prometheus metrics to Datadog for visualization and alerting. It's designed to be simple to set up.
+- Easy to set up DataDog Agent on Droplets to monitor, disk space, CPU, memory, running status, and logs) and Dashboards to visualize 
+- Not a lot of pre-built dashboards. We will need have to invest quite a bit of time to understand metrics and build dashboards before being able to make full use of the solution.
+- No native support for Grafana Loki, Custom support for log aggregation
+
 
 You can also get more information about the pricing page [here](https://www.datadoghq.com/pricing/).
 
@@ -97,4 +114,30 @@ The components include:
 - Users: 5 active users are included with the subscription ($8 per user/month for additional users if needed). 
 - Metrics: Includes 15k metrics with 13 months of retention.
 
+
+Integration and Features: 
+- Native Integration with Grafana, Prometheus and Grafana Loki  
+- Easy installation of node exporter to monitor, disk space, CPU, memory, running status, and logs) and visualize and alerts 
+- Grafana Cloud offers a comprehensive, [customizable dashboard](https://grafana.com/grafana/dashboards/) for data tracking and visualization(we already have a Forest Dashboard)
+- Easy set-up and configure 
+- Large community support 
+
+
 Further details can be found on the [Grafana Cloud pricing page](https://grafana.com/pricing/).
+
+
+
+## Conclusion
+
+Following a comprehensive analysis of the three managed monitoring services, we have decided to adopt New Relic for our Forest Infrastructure monitoring needs. The reasons behind our choice are multifold: 
+
+New Relic's robust capabilities are well suited for monitoring various components of our infrastructure, including the Snapshot-Service, Sync-Check Service, and our Forest and lotus Nodes. This aligns with our need for a service that can provide comprehensive external monitoring. 
+
+Cost-wise, New Relic's pricing model is advantageous to us. Our estimated monitoring data and log output fit well within the limits of their standard plan. This pricing model also provides us the flexibility to scale our monitoring activities in the future without significantly impacting the cost. 
+
+The integration of New Relic with Prometheus OpenMetrics is a beneficial feature as it allows us to scrape Prometheus endpoints and visualize crucial metrics. New Relic's custom instrumentation and telemetry offer added benefits by enabling us to monitor specific operations such as tipset validation and alert us to performance regressions. 
+
+New Relic's user-friendly interface simplifies the process of setting up custom alerts and provides an interactive dashboard for real-time tracking of metrics. 
+
+However, considering our specific needs, New Relic seems to be the best fit. While New Relic's features, cost-effective pricing model, and integration capabilities align with our specific use case.
+  
