@@ -111,11 +111,11 @@ Grafana Cloud offers free, Pro, and Advanced plans.
 - Cost: Free. 
 - Includes 10k metrics, 50GB logs, 14 days retention. 
 
-**Pro Plan: **
+**Pro Plan:**
 - Cost: $49 per user/month. 
 - Includes 15k metrics, 100GB logs, and 13 months of retention. 
 
-**Advanced Plan: **
+**Advanced Plan:**
 - Cost: Varies based on usage (contact Grafana for pricing). 
 - Customizable metrics, logs, users, and retention period. 
 
