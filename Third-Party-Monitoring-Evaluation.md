@@ -22,7 +22,7 @@ Furthermore, the proposed solution is as follows:
 
 - **Managed Monitoring Service (Initial Consideration):** Ideally, a managed monitoring platform would provide comprehensive and effective oversight of our Snapshot Service. Services such as New Relic, Datadog, and Grafana Cloud are under consideration. However, these platforms generally lack native support for Digital Ocean Spaces and are typically designed with AWS S3; notably, Digital Ocean Spaces are S3-compatible, which suggests the potential for compatibility. Therefore, we aim to explore potential workarounds, integrations, or compatibility options that enable these platforms to monitor our DigitalOcean Space effectively. However, we must acknowledge that the feasibility and effectiveness of this solution can only be fully assessed during the actual implementation process. This underscores the importance of flexibility and contingency planning in our monitoring strategy.
 
-**- DigitalOcean (DO) Function:** If our chosen managed services cannot meet all requirements or are not cost-effective, we will consider developing a custom function in DO to handle these checks.
+- **DigitalOcean (DO) Function:** If our chosen managed services cannot meet all requirements or are not cost-effective, we will consider developing a custom function in DO to handle these checks.
 
 ### Sync-Check Service
 The accepted criteria are as follows:
@@ -117,7 +117,7 @@ Grafana Cloud offers free, Pro, and Advanced plans.
 - Includes 15k metrics, 100GB logs, and 13 months of retention. 
 
 **Advanced Plan:**
-- Cost: Varies based on usage (contact Grafana for pricing). 
-- Customizable metrics, logs, users, and retention period. 
+- Cost: $299/month/per usage. 
+- Customizable metrics, logs, users, and retention period.
 
 Further details can be found on the [Grafana Cloud pricing page](https://grafana.com/pricing/).
