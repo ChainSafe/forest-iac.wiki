@@ -31,7 +31,7 @@ The accepted criteria are as follows:
 
 Furthermore, the proposed solution is as follows:
 
-- **Managed Monitoring Service:** Most managed services can monitor whether a service is running and send alerts based on those metrics. Depending on the specifics of the Sync-Check Service, solutions like New Relic, Datadog, or Grafana Cloud are suitable. This will be confirmed during the implementation phase.
+- **Managed Monitoring Service:** Most managed services can monitor whether a service is running and send alerts based on those metrics. Depending on the specifics of the Sync-Check Service, solutions like New Relic, Datadog, or Grafana Cloud are suitable.
 
 ### Forest and lotus Nodes (Mainnet and Calibnet)
 The accepted criteria are as follows:
@@ -41,7 +41,7 @@ The accepted criteria are as follows:
 
 Furthermore, the proposed solution is as follows:
 
-- **Managed Monitoring Service:** Managed services such as New Relic, Datadog, or Grafana Cloud can often monitor server nodes, including checking if the nodes are running, tracking specific metrics (like epoch advancement), and monitoring storage usage. These capabilities will need to be confirmed during the implementation phase.
+- **Managed Monitoring Service:** Managed services such as New Relic, Datadog, or Grafana Cloud can often monitor server nodes, including checking if the nodes are running, tracking specific metrics (like epoch advancement), and monitoring storage usage.
 
 ## Conclusion 
 The plans outlined in this document represent my initial strategy for effectively monitoring the Forest Infrastructure. However, these considerations are still being determined and will likely evolve. As we continue to work on and expand the infrastructure, new requirements and unexpected challenges may arise. Therefore, the big plan is to remain flexible, continuously re-evaluating and refining our approach. This iterative process ensures that the highest levels of reliability and performance are maintained within the Forest Infrastructure. 
