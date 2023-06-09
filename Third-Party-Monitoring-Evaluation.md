@@ -89,7 +89,7 @@ You can also get more details on the pricing page [here](https://newrelic.com/pr
 
 The components include:
 - Infrastructure Monitoring: $18 per host/month, for 6 nodes
-- Log Management: $0.10 per ingested GB/month. 120GB
+- Log Management: 120GB of estimated data ingestion/month. $0.10 per ingested GB/month. 
 - Log Retention: $2.50 per million log events/month. 30 days 
 - Log Forwarding to Custom Destinations: $0.25 per GB outbound/destination/month. (If needed)
 - User Pricing: Not explicitly mentioned on their pricing page, and from further research, it appears they do not have per-user pricing.
