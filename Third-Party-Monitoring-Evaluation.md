@@ -53,6 +53,8 @@ In this section, we will calculate the cost estimations for various services und
 - Forest snapshot Node 
 - Forest sync Check Node
 - Snapshot spaces bucket
+
+
 Total of 6 nodes for all services required to be monitored. We anticipate that the cumulative log output of all nodes will be about 100GB/month, and the estimated data from monitoring the infrastructure of all nodes will be about 20GB/month
 
 
