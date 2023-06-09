@@ -43,81 +43,59 @@ Furthermore, the proposed solution is as follows:
 
 - **Managed Monitoring Service:** Managed services such as New Relic, Datadog, or Grafana Cloud can often monitor server nodes, including checking if the nodes are running, tracking specific metrics (like epoch advancement), and monitoring storage usage.
 
-## Conclusion 
-The plans outlined in this document represent my initial strategy for effectively monitoring the Forest Infrastructure. However, these considerations are still being determined and will likely evolve. As we continue to work on and expand the infrastructure, new requirements and unexpected challenges may arise. Therefore, the big plan is to remain flexible, continuously re-evaluating and refining our approach. This iterative process ensures that the highest levels of reliability and performance are maintained within the Forest Infrastructure. 
-
-
 
 ## Evaluating Managed Monitoring Offers 
 
+In this section, we will calculate the cost estimations for various services under consideration, based on the projected usage across all nodes.
+
+### Overview of the Infrastructure Proposed for Monitoring:
+- Forest and Lotus Node (4 total)
+- Forest snapshot Node 
+- Forest sync Check Node
+- Snapshot spaces bucket
+
+We anticipate that the cumulative log output of all nodes will be about 100GB/month, and the estimated data from monitoring the infrastructure of all nodes will be about 20GB/month
+
+
 ### New Relic
-**New Relic Standard Plan**
-- Cost: It varies depending on the usage 
+**New Relic Standard Plan(On demand)**
+- Estimated Cost: $105.1/month  
 
 The components include:
-- 1 full platform user free after $99/month/user maximum of 5
-- 100GB of data ingest per month for free, then 0.03 per GB after that 
+- 1 free full platform user ($99/month/user for up to 5 additional users if needed).
+- 120GB of estimated data ingestion/month.100GB free and then  $0.30 per GB after that. 
 - Basic users: unlimited
-- Core user: $49/month per user 
-
-**New Relic Pro Plan**
-- Cost: It varies depending on the usage 
-
-The components include:
-- 1 full platform user free and then $349/month per user 
-- 100GB of data ingest per month for free, then 0.03 per GB after that 
-- Basic users: unlimited
-- Core user: $49/ month per user 
-
-**New Relic Enterprise Plan**
-- Cost: It varies depending on the usage
-
-The components include:
-- 1 full platform user free and then $549/month per user
-- 100GB of data ingest per month for free, then 0.03 per GB after that 
-- Basic users: unlimited
-
-**Features:**
-- Core user: $49/ month per user
+- 2 Core user: $49/month per user
+- Data Retention: 8 days by default for free with an additional cost of $0.05/month for extended retention. 
 
 You can also get more details on the pricing page [here](https://newrelic.com/pricing#pricing_plan-data)
 
 
 ### Datadog 
 **Pro Plan Pricing(On demand):**
+- Estimated Cost: $118/month
 
+The components include:
 - Infrastructure Monitoring: $18 per host/month. 
-- APM: $35 per host/month. 
 - Log Management: $0.10 per ingested GB/month. 
 - Log Retention: $2.50 per million log events/month. 
 - Log Forwarding to Custom Destinations: $0.25 per GB outbound/destination/month.
+- User Pricing: Not explicitly mentioned on their pricing page, and from further research, it appears they do not have per-user pricing.
 
-It is also good to note that pricing for users is not explicitly mentioned on their pricing page; it might be best to contact Datadog for exact pricing details regarding user licenses.
-
-**Enterprise Plan Pricing(On-demand):**
-
-- Infrastructure Monitoring: $27 per host/month. 
-- APM: $40 per host/month. 
-- Log Management: $0.10 per ingested GB/month. 
-- Log Retention: $2.50 per million log events/month. 
-- Log Forwarding to Custom Destinations: $0.25 per GB outbound/destination/month.
-
-It is also good to note that pricing for users is not explicitly mentioned on their pricing page; it might be best to contact Datadog for exact pricing details regarding user licenses. You can also get more information about the pricing page [here](https://www.datadoghq.com/pricing/).
+You can also get more information about the pricing page [here](https://www.datadoghq.com/pricing/).
 
 
 ### Grafana Cloud Pricing
 Grafana Cloud offers free, Pro, and Advanced plans. 
 
-**Free Plan**
-- Cost: Free. 
-- Includes 10k metrics, 50GB logs, 14 days retention. 
-
 **Pro Plan:**
-- Cost: $49 per user/month. 
-- Includes 15k metrics, 100GB logs, and 13 months of retention. 
+- Estimated Cost: $39/month
 
-**Advanced Plan:**
-- Cost: $299/month/per usage. 
-- Customizable metrics, logs, users, and retention period.
+The components include:
+- Subscription Fee: $29/month. 
+- Log Management: 100GB included with the subscription ($0.50/GB/month beyond that). 
+- Retention: 30 days included with the subscription. 
+- Users: 5 active users are included with the subscription ($8 per user/month for additional users if needed). 
+- Metrics: Includes 15k metrics with 13 months of retention.
 
 Further details can be found on the [Grafana Cloud pricing page](https://grafana.com/pricing/).
