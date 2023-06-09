@@ -70,13 +70,14 @@ The components include:
 - Data Retention: 8 days by default for free with an additional cost of $0.05/month for extended retention. 
 
 
-Integrations and Feature:
+Integrations and Features:
 - New Relic [Prometheus OpenMetrics](https://docs.newrelic.com/docs/infrastructure/prometheus-integrations/get-started/send-prometheus-metric-data-new-relic/#OpenMetrics) integrations of New Relic for Docker allow us to scrape Prometheus endpoints and send the data to New Relic, so we can store and visualize crucial metrics.
 - [Custom instrumentation](https://docs.newrelic.com/docs/apm/agents/manage-apm-agents/agent-data/custom-instrumentation/) and [Telemetry](https://github.com/newrelic/newrelic-telemetry-sdk-rust#readme), this could be used to monitor how fast a e.g., tipset validation executes, with historical data. This would let us spot performance regressions easily.
 - Easy to set up relic agent on Droplets to monitor, disk space, CPU, memory, running status, and logs)
 - Custom Alerts Setup: Datadog allows the creation of custom alerts based on metrics, traces, and logs.  New Relic allows for the creation of custom alerts using their Alerts UI or through the REST API.
-- Dashboard: New Relic provides interactive dashboards that can be customized to visualize metrics data. These dashboards support real-time tracking of metrics. 
-No native integration for Grafana Loki
+- New Relic offers user-friendly, interactive dashboards that can be tailored to depict a wide array of metrics data. These dashboards facilitate real-time monitoring of various metrics, providing near-instantaneous visibility into critical parameters such as CPU usage, storage levels, and memory consumption
+   
+- No native integration for Grafana Loki
 
 
 You can also get more details on the pricing page [here](https://newrelic.com/pricing#pricing_plan-data)
@@ -97,8 +98,8 @@ The components include:
 Integration and Features: 
 - DataDog [Prometheus OpenMetrics](https://docs.datadoghq.com/containers/docker/prometheus/?tab=standard) Collect our exposed Prometheus and OpenMetrics metrics from our Docker containers by using the Datadog Agent, Datadog supports Prometheus metrics, which allows you to send your - Prometheus metrics to Datadog for visualization and alerting. It's designed to be simple to set up.
 - Easy to set up DataDog Agent on Droplets to monitor, disk space, CPU, memory, running status, and logs) and Dashboards to visualize 
-- Not a lot of pre-built dashboards. We will need have to invest quite a bit of time to understand metrics and build dashboards before being able to make full use of the solution.
-- No native support for Grafana Loki, Custom support for log aggregation
+- New Relic provides a selection of pre-built dashboards that readily display critical parameters like CPU usage, storage levels, and memory consumption. However, it's important to note that the quantity of these pre-constructed dashboards is limited. To fully harness the capabilities of this solution, we'll need to invest time in comprehending the metrics and constructing custom dashboards tailored to our specific needs.
+- No native support for Grafana Loki
 
 
 You can also get more information about the pricing page [here](https://www.datadoghq.com/pricing/).
