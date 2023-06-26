@@ -1,4 +1,4 @@
-## Recovery Steps incase of Exposed New Relic Destination ID
+## Response Procedure for an Exposed New Relic Destination ID
 
 This guide is designed to assist in the event that a New Relic Destination ID becomes exposed. It outlines step-by-step actions to take to mitigate potential risks and safeguard our systems.
 
