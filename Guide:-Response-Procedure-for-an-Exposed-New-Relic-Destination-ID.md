@@ -7,8 +7,8 @@ This guide is designed to assist in the event that a New Relic Destination ID be
 The initial response to exposure involves the deletion of any workflows associated with the exposed Destination ID.
 
 - Navigate to the `Alerts and AI` section on the New Relic Home Page.
-- From there, select Workflows
-- Find and select the associated `workflows` with the exposed Destination ID.
+- From there, select `Workflows`
+- Find and select the associated `workflows` with the exposed `Destination ID`.
 - Choose the option to delete these workflows.
 
 Remember to confirm the deletion when prompted. It's important to be sure that you're deleting the correct workflows, as this action is irreversible.
@@ -31,7 +31,7 @@ Once the exposed destination and associated workflows have been successfully rem
 
 Follow the detailed instructions provided in the New Relic documentation. You can access this by clicking [here](https://docs.newrelic.com/docs/alerts-applied-intelligence/notifications/notification-integrations/#slack).
 
-Remember, the restoration process should be done with care. Ensure that your new Destination ID is securely stored and shared to avoid future exposures.
+Remember, the restoration process should be done with care. Ensure that the new Destination ID is securely stored and shared to avoid future exposures.
 
 ## Conclusion
 The exposure of a New Relic Destination ID is a significant event that requires immediate action. By following these steps, you can mitigate potential harm and promptly restore operations. As always, prioritize the security of your IDs to prevent such events in the future
