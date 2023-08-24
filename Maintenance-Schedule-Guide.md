@@ -14,7 +14,7 @@ A bi-weekly maintenance routine offers a balanced approach between ensuring our 
 
 #### Basic Pre-checks:
 
-- Verify the status of all nodes to confirm they are operational. You can conveniently assess this by reviewing the [New Relic Dashboard](https://onenr.io/0VjYxXbJER0) for all active nodes. Additionally, log into [Digital Ocean](https://cloud.digitalocean.com/projects) for further confirmation. Document any inconsistencies or anomalies you observe or open and issue [here](https://github.com/ChainSafe/forest-iac/issues/new/choose)
+- Verify the status of all nodes to confirm they are operational. You can conveniently assess this by reviewing the [New Relic Dashboard](https://onenr.io/0VjYxXbJER0) for all active nodes. Additionally, log into [Digital Ocean](https://cloud.digitalocean.com/projects) for further confirmation. Document any inconsistencies or anomalies you observe or open an issue [here](https://github.com/ChainSafe/forest-iac/issues/new/choose)
 
 - Check The snapshot buckets for [Mainnet](https://cloud.digitalocean.com/spaces/forest-snapshots/mainnet) and [Calibnet](https://cloud.digitalocean.com/spaces/forest-snapshots/calibnet). Confirm that snapshots update as expected and adhere to their Hourly schedules.
 
